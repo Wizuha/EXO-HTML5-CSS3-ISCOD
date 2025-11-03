@@ -1,0 +1,20 @@
+.header {
+  display: flex;
+  justify-content: center;
+  width: 100vw;
+}
+
+.content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+span {
+  color: green;
+}
+
+h3 {
+  color: green;
+}
